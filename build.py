@@ -14,7 +14,7 @@ import shutil
 ROOT = pathlib.Path(__file__).parent
 SRC, OUT = ROOT / "src", ROOT / "public"
 SITE = "https://www.thecuresalonsuites.com"
-PHONE, PHONE_LINK, EMAIL = "(513) 850-4994", "+15138504994", "leasing@thecuresalonsuites.com"
+PHONE, PHONE_LINK, EMAIL = "(513) 402-2368", "+15134022368", "leasing@thecuresalonsuites.com"
 INSTAGRAM = "https://www.instagram.com/thecuresalonsuites"
 
 # ---- Tenants: one list feeds Find a pro and both location pages --------------------------
@@ -131,7 +131,7 @@ def place(key):
 
 def structured_data(path, ctx):
     base = {"@context": "https://schema.org", "@type": "LocalBusiness", "name": "The Cure Salon Suites",
-            "telephone": "+1-513-850-4994", "email": EMAIL, "image": f"{SITE}/images/og-lobby.jpg",
+            "telephone": "+1-513-402-2368", "email": EMAIL, "image": f"{SITE}/images/og-lobby.jpg",
             "sameAs": [INSTAGRAM]}
     if "loc" in ctx:
         base.update({"name": f"The Cure Salon Suites {LOCATIONS[ctx['loc']]['town']}", "url": SITE + path,

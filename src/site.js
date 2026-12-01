@@ -164,7 +164,7 @@
       form.reset();
       status.textContent = 'Thanks! Your tour request is in. Olivia will reach out soon to set up a time.';
     }).catch(function () {
-      status.textContent = "Your request didn't go through. Call or text Olivia at (513) 850-4994, or email leasing@thecuresalonsuites.com.";
+      status.textContent = "Your request didn't go through. Call or text Olivia at (513) 402-2368, or email leasing@thecuresalonsuites.com.";
     }).finally(function () {
       status.hidden = false;
       button.disabled = false;
