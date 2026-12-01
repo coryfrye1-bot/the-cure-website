@@ -103,7 +103,10 @@
     };
     var openViewer = function (set, link) {
       if (!lb) buildViewer();
-      links = Array.prototype.slice.call(set.querySelectorAll('a.zoom'));
+      var seen = {};
+      links = Array.prototype.slice.call(document.querySelectorAll('[data-gallery="' + set.getAttribute('data-gallery') + '"] a.zoom'))
+        .filter(function (a) { var h = a.getAttribute('href'); if (seen[h]) return false; seen[h] = true; return true; });
+      link = links.filter(function (a) { return a.getAttribute('href') === link.getAttribute('href'); })[0] || links[0];
       track.textContent = '';
       links.forEach(function (a) {
         var slide = document.createElement('div'); slide.className = 'lb-slide';

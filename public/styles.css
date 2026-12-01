@@ -443,3 +443,5 @@ html.lb-open { overflow: hidden; }
   .lb-next { right: max(24px, env(safe-area-inset-right, 0px)); }
   .lb-slide { padding-inline: 104px; }
 }
+.arch .zoom::after { top: auto; bottom: 22px; right: 22px; }
+.included-photo .zoom::after { top: 12px; right: 12px; }
