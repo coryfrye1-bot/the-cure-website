@@ -404,3 +404,42 @@ fieldset.field legend { margin-bottom: 6px; padding: 0; }
 .dir-head h3 a { color: inherit; text-decoration: none; }
 .dir-head h3 a:hover { color: var(--accent); }
 .dir-groups.single .dir-head { display: none; }
+
+/* ===== Photo viewer ===== */
+.zoom { position: relative; display: block; height: 100%; cursor: zoom-in; border-radius: inherit; }
+.zoom::after { content: ""; position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border-radius: 50%; pointer-events: none;
+  background: rgba(20, 17, 14, 0.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F4F0EA' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7'/%3E%3C/svg%3E") center / 14px no-repeat;
+  opacity: 0.85; transition: opacity .15s ease, transform .15s ease; }
+.zoom:hover::after, .zoom:focus-visible::after { opacity: 1; transform: scale(1.08); }
+.zoom:focus-visible { outline: 3px solid var(--gold-line); outline-offset: -3px; }
+.gallery-hint { color: var(--muted); font-size: var(--step--1); margin-top: 12px; }
+html.lb-open { overflow: hidden; }
+
+/* The viewer itself keeps one dark look in both themes, like a photo lightbox */
+.lb { position: fixed; inset: 0; z-index: 100; display: grid; grid-template-rows: auto minmax(0, 1fr) auto;
+  background: #0E0C0A; color: #F4F0EA; font-family: var(--font-body); }
+.lb-top { display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: calc(env(safe-area-inset-top, 0px) + 12px) max(16px, env(safe-area-inset-right, 0px)) 8px max(16px, env(safe-area-inset-left, 0px)); }
+.lb-count { margin: 0; font-size: 0.85rem; letter-spacing: 0.14em; font-variant-numeric: tabular-nums; color: #CFC6B8; }
+.lb-track { display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior: contain; outline: none; }
+.lb-track::-webkit-scrollbar { display: none; }
+.lb-slide { flex: 0 0 100%; min-width: 0; display: grid; place-items: center; scroll-snap-align: center; scroll-snap-stop: always;
+  padding-inline: max(16px, env(safe-area-inset-left, 0px)); }
+.lb-slide img { max-width: 100%; max-height: 100%; max-height: calc(100dvh - 170px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  width: auto; height: auto; object-fit: contain; border-radius: 6px; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.8); }
+.lb-bottom { display: grid; grid-template-columns: 48px minmax(0, 1fr) 48px; align-items: center; gap: 12px;
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 16px) max(16px, env(safe-area-inset-left, 0px)); }
+.lb-cap { margin: 0; text-align: center; font-size: 0.95rem; color: #E9E2D6; }
+.lb-btn { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; cursor: pointer; color: #F4F0EA;
+  border: 1.5px solid rgba(244, 240, 234, 0.35); background: rgba(244, 240, 234, 0.08); transition: background-color .15s ease; }
+.lb-btn svg { width: 22px; height: 22px; }
+.lb-btn:hover { background: rgba(244, 240, 234, 0.18); }
+.lb-btn:disabled { opacity: 0.28; cursor: default; }
+.lb-btn:focus-visible { outline: 3px solid #C6A15A; outline-offset: 2px; }
+@media (min-width: 900px) {
+  .lb-bottom { grid-template-columns: minmax(0, 1fr); }
+  .lb-prev, .lb-next { position: fixed; top: 50%; transform: translateY(-50%); width: 56px; height: 56px; }
+  .lb-prev { left: max(24px, env(safe-area-inset-left, 0px)); }
+  .lb-next { right: max(24px, env(safe-area-inset-right, 0px)); }
+  .lb-slide { padding-inline: 104px; }
+}
