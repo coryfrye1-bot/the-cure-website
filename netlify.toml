@@ -1,0 +1,4 @@
+# Plain static site: no build step. Netlify publishes the files in this folder as they are.
+[build]
+  publish = "."
+  command = ""
