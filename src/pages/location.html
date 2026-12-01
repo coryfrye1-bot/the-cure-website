@@ -1,0 +1,49 @@
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">The Cure Salon Suites · {{loc:town}}</p>
+        <h1 id="hero-title">Salon suites in <em class="gold-text">{{loc:town}}, Ohio</em></h1>
+        <p class="lede">{{loc:intro}}</p>
+        <p class="hero-meta"><span><strong>{{loc:street}}</strong>, {{loc:town}}, OH {{loc:zip}}</span><span>{{loc:suites_line}}</span></p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#pros">Book with a pro</a>
+          <a class="btn btn-ghost" href="{{loc:maps}}" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </div>
+      <figure class="arch hero-photo">
+        <img src="/images/{{loc:hero_img}}" alt="{{loc:hero_alt}}" width="{{loc:hero_w}}" height="{{loc:hero_h}}">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section tight-top" id="pros" aria-labelledby="pros-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">For clients</p>
+        <h2 id="pros-title">The pros in {{loc:town}}</h2>
+        <p class="lede">Each suite is its own business. Book directly with your pro.</p>
+      </div>
+      <div class="dir-groups single">
+{{directory:{{loc:key}}}}      </div>
+      <p class="dir-note">Looking for someone at our other location? <a href="/find-a-pro/">See all pros</a>.</p>
+    </div>
+  </section>
+
+  <section class="section tight-top" id="inside" aria-labelledby="inside-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Take a look inside</p>
+        <h2 id="inside-title">Inside our {{loc:town}} suites</h2>
+      </div>
+{{gallery:{{loc:key}}}}    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap">
+      <div>
+        <h2>{{loc:band_title}}</h2>
+        <p>{{loc:band_text}}</p>
+      </div>
+      <a class="btn btn-primary" href="{{loc:band_href}}">{{loc:band_cta}}</a>
+    </div>
+  </div>

@@ -1,0 +1,43 @@
+  <section class="section contact" id="tour" aria-labelledby="contact-title">
+    <div class="wrap split">
+      <div class="contact-side">
+        <div class="section-head flush">
+          <p class="eyebrow">Tours &amp; waitlist</p>
+          <h2 id="contact-title">Come see the suites</h2>
+          <p class="lede">Tell us a little about you and we'll set up a time to show you around.</p>
+        </div>
+        <div class="contact-line"><span>Email</span><a href="mailto:leasing@thecuresalonsuites.com">leasing@thecuresalonsuites.com</a></div>
+        <div class="contact-line"><span>Call or text Olivia</span><a href="tel:+15138504994">(513) 850-4994</a></div>
+        <div class="contact-line"><span>Instagram</span><a href="https://www.instagram.com/thecuresalonsuites" target="_blank" rel="noopener">@thecuresalonsuites</a></div>
+      </div>
+
+      <form class="form" id="tour-form" name="tour-request" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <p hidden><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field full"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-craft">What do you do?</label>
+          <select id="f-craft" name="craft">
+            <option>Hair stylist</option><option>Esthetician</option><option>Microblading or PMU</option><option>Lash artist</option><option>Nail technician</option><option>Tattoo artist</option><option>Barber</option><option>Massage or wellness</option><option>Other</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-book">Your client base today</label>
+          <select id="f-book" name="clientele">
+            <option>Just getting started</option><option>Some regulars</option><option>Fully booked</option>
+          </select>
+        </div>
+        <fieldset class="field full">
+          <legend>What are you interested in?</legend>
+          <div class="choice">
+            <label for="f-s5"><input type="checkbox" id="f-s5" name="suite_5" value="Yes"> Suite 5 (Springboro)</label>
+            <label for="f-loc-s"><input type="checkbox" id="f-loc-s" name="springboro" value="Yes"> Springboro</label>
+            <label for="f-loc-w"><input type="checkbox" id="f-loc-w" name="waynesville" value="Yes"> Waynesville</label>
+            <label for="f-loc-n"><input type="checkbox" id="f-loc-n" name="next_location" value="Yes"> Next location</label>
+          </div>
+        </fieldset>
+        <div class="field full"><label for="f-msg">Anything else we should know?</label><textarea id="f-msg" name="message" placeholder="When you'd like to move in, the services you offer, questions about the suites…"></textarea></div>
+        <div class="full"><button class="btn btn-primary" type="submit" id="f-submit">Request a tour</button></div>
+        <p class="form-status" id="f-status" role="status" hidden></p>
+      </form>
+    </div>
+  </section>

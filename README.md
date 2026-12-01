@@ -1,10 +1,20 @@
 # The Cure Salon Suites website
 
-The live site at https://www.thecuresalonsuites.com, hosted on Netlify.
+Live at https://www.thecuresalonsuites.com, hosted on Netlify. Every push to `main` goes live automatically.
 
-- `index.html` is the whole site: leasing, Suite 5, photos, tenant directory, locations, FAQ and the tour form.
-- `thanks.html` is shown after a tour request if the visitor's browser has JavaScript turned off.
-- `images/` holds every photo and the logo.
+## Pages
 
-Every change pushed to `main` goes live automatically. Each deploy uses Netlify credits, so group edits together.
-The tour form is a Netlify Form named `tour-request`; submissions appear under Forms in Netlify.
+| URL | Who it's for |
+| --- | --- |
+| `/` | Everyone: choose "Lease a suite" or "Find your pro" |
+| `/lease/` | Beauty pros: Suite 5, what's included, how leasing works, Olivia, FAQ, tour form |
+| `/find-a-pro/` | Clients: every pro with booking links, filters, client FAQ |
+| `/springboro/`, `/waynesville/` | One page per location, for each Google Business Profile |
+
+## Making changes
+
+1. Edit `src/` (pages, shared pieces, styles) or the tenant list and locations at the top of `build.py`.
+2. Run `python3 build.py`, which rebuilds everything in `public/`.
+3. Commit `src/`, `build.py` and `public/` together and push.
+
+Each deploy uses Netlify credits, so group edits together. The tour form is a Netlify Form named `tour-request`.
