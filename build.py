@@ -16,6 +16,7 @@ SRC, OUT = ROOT / "src", ROOT / "public"
 SITE = "https://www.thecuresalonsuites.com"
 PHONE, PHONE_LINK, EMAIL = "(513) 402-2368", "+15134022368", "leasing@thecuresalonsuites.com"
 INSTAGRAM = "https://www.instagram.com/thecuresalonsuites"
+PORTAL = "https://portal.thecuresalonsuites.com"  # tenant portal (Cloudflare Pages); sign-in page
 
 # ---- Tenants: one list feeds Find a pro and both location pages --------------------------
 # tags drive the filter chips: nails, brows, skin, hair, pmu, tattoo
@@ -151,6 +152,7 @@ def header(nav_key):
              ("springboro", "/springboro/", "Springboro"), ("waynesville", "/waynesville/", "Waynesville")]
     links = "\n".join(f'      <a href="{href}"' + (' aria-current="page"' if key == nav_key else "") + f">{label}</a>"
                       for key, href, label in items)
+    links += f'\n      <a class="nav-tenant" href="{PORTAL}">Tenant login</a>'
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
@@ -179,6 +181,7 @@ def footer():
       <a href="/waynesville/">Waynesville</a>
       <a href="/lease/#tour">Tour a suite</a>
       <a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
+      <a href="{PORTAL}">Tenant login</a>
     </nav>
     <div class="foot-locs">
 {locs}
