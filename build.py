@@ -209,7 +209,7 @@ def page(path, body_file, nav_key, title, desc, ctx, css_v, js_v):
 <meta property="og:type" content="website">
 {robots}<link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#FAF8F5">
+<meta name="theme-color" content="#F7F0E4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=Jost:wght@400;500;600&amp;family=Barlow+Condensed:wght@500;600&amp;display=swap">
