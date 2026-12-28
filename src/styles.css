@@ -50,6 +50,10 @@ body {
   font-size: var(--step-0);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  /* Bodoni Moda's display cut (high optical size) has hairline strokes that vanish on screens. Pin a small
+     optical size so its thin strokes stay sturdy at every size, keeping the same luxe Didone look. */
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 11;
 }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--header); }
 a { color: var(--accent); }
