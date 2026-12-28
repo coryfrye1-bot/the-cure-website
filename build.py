@@ -146,9 +146,13 @@ def structured_data(path, ctx):
     return '<script type="application/ld+json">\n' + json.dumps(base, indent=2, ensure_ascii=False) + "\n</script>\n"
 
 
+PORTAL_SIGN_IN = "https://portal.thecuresalonsuites.com/sign-in"   # the tenant portal (separate app)
+
+
 def header(nav_key):
     items = [("lease", "/lease/", "Lease a suite"), ("find", "/find-a-pro/", "Find a pro"),
-             ("springboro", "/springboro/", "Springboro"), ("waynesville", "/waynesville/", "Waynesville")]
+             ("springboro", "/springboro/", "Springboro"), ("waynesville", "/waynesville/", "Waynesville"),
+             ("portal", PORTAL_SIGN_IN, "Tenant login")]
     links = "\n".join(f'      <a href="{href}"' + (' aria-current="page"' if key == nav_key else "") + f">{label}</a>"
                       for key, href, label in items)
     return f"""<a class="skip" href="#main">Skip to content</a>
@@ -178,6 +182,7 @@ def footer():
       <a href="/springboro/">Springboro</a>
       <a href="/waynesville/">Waynesville</a>
       <a href="/lease/#tour">Tour a suite</a>
+      <a href="{PORTAL_SIGN_IN}">Tenant login</a>
       <a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
     </nav>
     <div class="foot-locs">
