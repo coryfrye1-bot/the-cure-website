@@ -8,14 +8,14 @@
   --header: #FFFDF8;      /* off-white header, as in the portal's top bar */
   --surface: #F4EAD8;     /* sand: light tan bands */
   --card: #FFFFFF;        /* white cards */
-  --ink: #3A2A1B;         /* deep warm brown text (darker for readability, Dec 28) */
-  --muted: #5C4834;        /* secondary text: still warm, AA on cream, sand and white */
+  --ink: #4A3826;         /* deep warm brown text */
+  --muted: #7A6650;
   --line: #E8DAC2;
   --tan: #E6D3B1;
-  --accent: #6F521C;      /* dark gold for links, labels, numbers and icons */
+  --accent: #8C6A28;      /* dark gold for links, numbers and icons */
   --gold-line: #C9A75E;   /* gold: buttons, rules and frames */
   --gold-hover: #BF9B4E;
-  --gold-grad: linear-gradient(100deg, #6F521C 0%, #8C6A28 40%, #97742F 55%, #84632A 80%, #6F521C 100%);   /* gold text: dark enough to read on cream */
+  --gold-grad: linear-gradient(100deg, #9A7531 0%, #D4B36C 42%, #E6CC8C 55%, #A9853F 80%, #8D6B2C 100%);
   --accent-soft: #FBF1DC;
   --on-accent: #FFFFFF;
   --board: #A3845A;       /* camel letter-board felt */
@@ -23,7 +23,7 @@
   --board-letter: #FFFFFF;
   --board-frame: linear-gradient(135deg, #E7D09C 0%, #C9A75E 35%, #E9D3A2 55%, #B8954F 100%);
   --banner-bg: #FBF1DC;
-  --banner-fg: #3A2A1B;
+  --banner-fg: #4A3826;
   --shadow: rgba(120, 92, 48, 0.28);
 
   --font-display: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
@@ -167,7 +167,7 @@ section { scroll-margin-top: 88px; }
 .fact span { color: var(--muted); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; }
 
 /* Tan bands: small gold text one shade deeper so it reads on sand */
-.band, .suite5, .owners, .contact { --accent: #6F521C; }
+.band, .suite5, .owners, .contact { --accent: #7E5F27; }
 
 /* Waitlist band */
 .band { background: var(--surface); }
@@ -326,7 +326,7 @@ fieldset.field legend { margin-bottom: 6px; padding: 0; }
 .contact-line a, .contact-line p { font-size: 1.1rem; overflow-wrap: anywhere; }
 
 /* Footer */
-.site-footer { background: var(--surface); border-top: 2px solid var(--gold-line); --accent: #6F521C; }
+.site-footer { background: var(--surface); border-top: 2px solid var(--gold-line); --accent: #7E5F27; }
 .site-footer .wrap { display: grid; gap: 28px; padding-block: 44px 52px; justify-items: center; text-align: center; }
 .site-footer p { color: var(--muted); font-size: var(--step--1); }
 .foot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 22px; }
@@ -354,7 +354,7 @@ fieldset.field legend { margin-bottom: 6px; padding: 0; }
 @media (max-width: 380px) { .header-cta { display: none; } }
 
 /* Home: the two doors */
-.hero-q { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 1.3rem; color: var(--ink); margin-top: 6px; }
+.hero-q { font-family: var(--font-display); font-style: italic; font-size: 1.3rem; color: var(--muted); margin-top: 6px; }
 .doors { display: grid; gap: 14px; grid-template-columns: 1fr; }
 @media (min-width: 560px) { .doors { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .door { position: relative; display: grid; gap: 8px; align-content: start; padding: 22px 22px 20px; border-radius: var(--radius); border: 1.5px solid var(--line); background: var(--card); color: var(--ink); text-decoration: none; transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease; min-width: 0; }
