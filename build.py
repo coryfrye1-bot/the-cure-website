@@ -25,7 +25,7 @@ TENANTS = {
         (2, "Miami Valley Microblading", "Permanent makeup &amp; microblading", "pmu brows", "https://www.miamivalleymicroblading.com/", "Book"),
         (3, "Phase Nails", "Builder gel &amp; Gel X nails", "nails", "https://www.instagram.com/phase.nails", "Instagram"),
         (4, "Hair by Ashley", "Hairstylist", "hair", "https://hair-by-ashley-103701.square.site/", "Book"),
-        (5, None, "85 sq ft · sink in suite · $161.54/week", "open", "/lease/#suite-5", "See it"),  # open suite
+        (5, None, "85 sq ft · sink in suite · $160/week", "open", "/lease/#suite-5", "See it"),  # open suite
         (6, "Liv’s Esthetics", "Lash extensions, facials &amp; brows", "skin brows", "https://livsesthetics.glossgenius.com", "Book"),
     ],
     "waynesville": [
@@ -45,7 +45,7 @@ LOCATIONS = {
         "hero_img": "spr-lobby-hero.jpg", "hero_w": 960, "hero_h": 1200, "hero_caption": "The Springboro lobby",
         "hero_alt": "The Cure's Springboro lobby: an arched gold mirror with The Cure logo, white armchairs, a gold candle stand and an olive tree",
         "band_title": "Suite 5 is open in Springboro",
-        "band_text": "A private suite with its own sink for $161.54 a week, with Wi‑Fi and utilities included.",
+        "band_text": "A private suite with its own sink for $160 a week, with Wi‑Fi and utilities included.",
         "band_href": "/lease/#suite-5", "band_cta": "See Suite 5",
     },
     "waynesville": {
@@ -68,7 +68,7 @@ PAGES = [
      "Private salon suites for independent beauty pros in Springboro and Waynesville, Ohio. Lease a suite, or find and book your nail tech, esthetician or stylist.", {}),
     ("/lease/", "lease.html", "lease",
      "Lease a Salon Suite in Springboro &amp; Waynesville, OH | The Cure Salon Suites",
-     "Private salon suites for licensed beauty pros with a sink in every suite, 24/7 access, Wi‑Fi and utilities included. Suite 5 in Springboro is open for $161.54/week.", {}),
+     "Private salon suites for licensed beauty pros with a sink in every suite, 24/7 access, Wi‑Fi and utilities included. Suite 5 in Springboro is open for $160/week.", {}),
     ("/find-a-pro/", "find-a-pro.html", "find",
      "Find a Beauty Pro | The Cure Salon Suites",
      "Find and book the nail techs, estheticians, lash and brow artists, stylists and tattoo artist at The Cure Salon Suites in Springboro and Waynesville, Ohio.", {}),
