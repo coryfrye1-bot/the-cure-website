@@ -45,7 +45,7 @@ LOCATIONS = {
         "hero_img": "spr-lobby-hero.jpg", "hero_w": 960, "hero_h": 1200, "hero_caption": "The Springboro lobby",
         "hero_alt": "The Cure's Springboro lobby: an arched gold mirror with The Cure logo, white armchairs, a gold candle stand and an olive tree",
         "band_title": "Suite 5 is open in Springboro",
-        "band_text": "A private suite with its own sink for $160 a week, with Wi‑Fi and utilities included.",
+        "band_text": "A private suite with its own sink for $160 a week, with Wi‑Fi and utilities included.<span class=\"promo-inline\" data-until=\"2027-01-31\" hidden> Move-in special: your first 2 weeks free when you sign by January 31.</span>",
         "band_href": "/lease/#suite-5", "band_cta": "See Suite 5",
     },
     "waynesville": {

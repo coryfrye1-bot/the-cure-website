@@ -1,4 +1,10 @@
 (function () {
+  // Limited-time offers carry data-until="YYYY-MM-DD" and stay hidden after that day (Eastern time)
+  var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  document.querySelectorAll('[data-until]').forEach(function (el) {
+    if (today <= el.getAttribute('data-until')) el.hidden = false; else el.remove();
+  });
+
   // Phone menu
   var menuBtn = document.querySelector('.menu-btn');
   var nav = document.getElementById('site-nav');
